@@ -1,0 +1,6 @@
+{
+  "name": "ARCHÉ — Architecture & Interior Design Studio",
+  "description": "Award-winning international architecture and interior design studio portfolio featuring curated projects, design philosophy, services, consultation booking, enquiries, and a secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
